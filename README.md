@@ -31,20 +31,6 @@ Out-of-fold cross-validation accuracy (n = 500):
 
 SB40 is predicted reliably across all three species. F40 prediction is weaker for cod than for the other two species, indicating the current feature set captures cod's fishing mortality target less completely.
 
-## Repository Structure
-
-```
-R/
-  00_bootstrap_simulation.R   Rceattle model fitting and 500 bootstrap replicates
-  01_feature_extraction.R     per-simulation feature table extraction
-  02_ml_training.R            XGBoost training and cross-validation
-data/
-  sim_extracted_cleaned.xlsx  extracted feature tables, one sheet per table
-poster/
-  poster.pdf                  IMS Symposium poster, 2026
-docs/
-  index.html                  project summary page
-README.md
 ```
 
 ## Requirements
